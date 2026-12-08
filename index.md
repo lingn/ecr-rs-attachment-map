@@ -16,7 +16,7 @@ Instead of only assigning a rigid personality box, adult attachment research oft
 Scores on both axes can be plotted as a point on a 2D map. Quadrant nicknames (Secure, Anxious, Avoidant, Fearful-Avoidant) are a reading of that point.
 
 ## Scoring outline (as published on AttachmentStyleMap)
-Verified from the live methodology page on 2026-12-07:
+As published on the live methodology page:
 
 - **18 interleaved items** rated 1–7  
 - **Odd items (9):** Avoidance (4 reverse-scored)  
@@ -30,17 +30,23 @@ Verified from the live methodology page on 2026-12-07:
 - **Partner Euclidean Gap:** `sqrt((Anx_A - Anx_B)² + (Avo_A - Avo_B)²)` with interpretation aids on the live partner tool
 
 ### Item origins (high level)
-Core items closely reflect published ECR-RS relationship-structures wording; some extended items adapt modern cues (e.g., texting delays, conflict escalation). Full statement table lives on the live methodology page — this Pages site should link there rather than republish every item if you want a shorter explainer.
+Core items closely reflect published ECR-RS relationship-structures wording; some extended items adapt modern cues (e.g., texting delays, conflict escalation). The full statement table is on the live [methodology](https://attachmentstylemap.com/methodology) page.
 
 **Not verified here beyond the live page:** any claim that this is an official ECR-RS administration, clinical cutoffs, or population norms. AttachmentStyleMap itself states educational scope only.
 
 ## Four quadrant nicknames
-| Anxiety | Avoidance | Nickname on site |
-| --- | --- | --- |
-| Lower | Lower | Secure |
-| Higher | Lower | Anxious |
-| Lower | Higher | Avoidant |
-| Higher | Higher | Fearful-Avoidant |
+
+<table>
+  <thead>
+    <tr><th>Anxiety</th><th>Avoidance</th><th>Nickname on site</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Lower</td><td>Lower</td><td>Secure</td></tr>
+    <tr><td>Higher</td><td>Lower</td><td>Anxious</td></tr>
+    <tr><td>Lower</td><td>Higher</td><td>Avoidant</td></tr>
+    <tr><td>Higher</td><td>Higher</td><td>Fearful-Avoidant</td></tr>
+  </tbody>
+</table>
 
 ## Try the free interactive map
 [Free Attachment Style Test (no email)](https://attachmentstylemap.com/) · [Partner Compatibility](https://attachmentstylemap.com/partner-compatibility) · [Methodology](https://attachmentstylemap.com/methodology)
